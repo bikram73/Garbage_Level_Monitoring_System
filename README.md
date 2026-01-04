@@ -280,10 +280,3 @@ python generate_realistic_data.py
 
 This project demonstrates IoT integration with web technologies for Indian smart city solutions, specifically addressing waste management challenges in Indian metropolitan areas.
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-**Built with ❤️ for Smart Indian Cities** 🇮🇳
